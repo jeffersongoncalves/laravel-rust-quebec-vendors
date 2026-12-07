@@ -2,6 +2,10 @@
 
 # Laravel Rust Quebec Vendors
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-quebec-vendors?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-quebec-vendors/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-quebec-vendors/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-quebec-vendors/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-quebec-vendors?style=flat-square)](LICENSE.md)
+
 A register of the service providers and third parties you communicate personal information to, under Quebec's private sector act as amended by Law 25, for [Laravel for Rust](https://laravel.com/rust).
 
 Rust port of [jeffersongoncalves/laravel-quebec-vendors](https://github.com/jeffersongoncalves/laravel-quebec-vendors).
