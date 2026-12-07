@@ -1,0 +1,19 @@
+[package]
+name = "laravel-rust-quebec-vendors"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Quebec Law 25 vendor register for Laravel for Rust: service providers and third parties, s. 18.3 contract checklist, privacy impact assessment outside Quebec, risk-based reviews and offboarding"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-quebec-vendors"
+keywords = ["laravel", "privacy", "quebec", "vendors", "compliance"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
