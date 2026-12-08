@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-quebec-vendors"
+name = "jeffersongoncalves-laravel-rust-quebec-vendors"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Quebec Law 25 vendor register for Laravel for Rust: service provi
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-quebec-vendors"
 keywords = ["laravel", "privacy", "quebec", "vendors", "compliance"]
+
+[lib]
+name = "laravel_rust_quebec_vendors"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }

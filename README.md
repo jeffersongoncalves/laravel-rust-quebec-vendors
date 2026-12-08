@@ -28,7 +28,7 @@ Each vendor then tells you what it still owes.
 
 ```toml
 [dependencies]
-laravel-rust-quebec-vendors = "0.1"
+jeffersongoncalves-laravel-rust-quebec-vendors = "0.1"
 ```
 
 ```rust
